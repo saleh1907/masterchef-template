@@ -1,0 +1,44 @@
+﻿@model List<ChefGetVM>
+<div class="container">
+	<div class="row">
+   <div  class="col-2">
+       <a asp-action="Create" class="btn btn-success" >Create</a>
+   </div>
+
+
+        <table class="table table-striped">
+            <thead>
+                <tr>
+                    <th scope="col">Id</th>
+                    <th scope="col">ImagePath</th>
+                    <th scope="col">FullName</th>
+                    <th scope="col">Position Name</th>
+                    <th scope="col">Actions</th>
+                </tr>
+            </thead>
+            <tbody>
+                @foreach (var chef in Model)
+                {
+                <tr>
+                    <th scope="row">@chef.Id</th>
+                    <td><img  src="~/images/@chef.ImagePath"/> </td>
+                    <td>@chef.FullName</td>
+                    <td>@chef.PositionName</td>
+                    <td>
+
+                        <a  asp-action="Update" asp-route-id="@chef.Id" class="btn btn-warning">Update</a>
+                        <a  asp-action="Delete" asp-route-id="@chef.Id" class="btn btn-danger">Delete</a>
+
+
+
+                    </td>
+                </tr>
+            
+                    
+                }
+            </tbody>
+        </table>
+
+
+	</div>
+</div>

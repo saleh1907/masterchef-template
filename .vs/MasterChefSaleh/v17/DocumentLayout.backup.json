@@ -1,0 +1,279 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\ACER\\NewRepo\\ConsoleApp1\\MasterChefSaleh\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{ADF0DE5F-0330-4EE2-9E9C-2F205C06B4E4}|MasterChefSaleh\\MasterChefSaleh.csproj|c:\\users\\acer\\newrepo\\consoleapp1\\masterchefsaleh\\masterchefsaleh\\areas\\admin\\controllers\\dashboardcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ADF0DE5F-0330-4EE2-9E9C-2F205C06B4E4}|MasterChefSaleh\\MasterChefSaleh.csproj|solutionrelative:masterchefsaleh\\areas\\admin\\controllers\\dashboardcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ADF0DE5F-0330-4EE2-9E9C-2F205C06B4E4}|MasterChefSaleh\\MasterChefSaleh.csproj|c:\\users\\acer\\newrepo\\consoleapp1\\masterchefsaleh\\masterchefsaleh\\areas\\admin\\controllers\\chefcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ADF0DE5F-0330-4EE2-9E9C-2F205C06B4E4}|MasterChefSaleh\\MasterChefSaleh.csproj|solutionrelative:masterchefsaleh\\areas\\admin\\controllers\\chefcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ADF0DE5F-0330-4EE2-9E9C-2F205C06B4E4}|MasterChefSaleh\\MasterChefSaleh.csproj|c:\\users\\acer\\newrepo\\consoleapp1\\masterchefsaleh\\masterchefsaleh\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ADF0DE5F-0330-4EE2-9E9C-2F205C06B4E4}|MasterChefSaleh\\MasterChefSaleh.csproj|solutionrelative:masterchefsaleh\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ADF0DE5F-0330-4EE2-9E9C-2F205C06B4E4}|MasterChefSaleh\\MasterChefSaleh.csproj|c:\\users\\acer\\newrepo\\consoleapp1\\masterchefsaleh\\masterchefsaleh\\contexts\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ADF0DE5F-0330-4EE2-9E9C-2F205C06B4E4}|MasterChefSaleh\\MasterChefSaleh.csproj|solutionrelative:masterchefsaleh\\contexts\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ADF0DE5F-0330-4EE2-9E9C-2F205C06B4E4}|MasterChefSaleh\\MasterChefSaleh.csproj|c:\\users\\acer\\newrepo\\consoleapp1\\masterchefsaleh\\masterchefsaleh\\views\\account\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{ADF0DE5F-0330-4EE2-9E9C-2F205C06B4E4}|MasterChefSaleh\\MasterChefSaleh.csproj|solutionrelative:masterchefsaleh\\views\\account\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ADF0DE5F-0330-4EE2-9E9C-2F205C06B4E4}|MasterChefSaleh\\MasterChefSaleh.csproj|c:\\users\\acer\\newrepo\\consoleapp1\\masterchefsaleh\\masterchefsaleh\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{ADF0DE5F-0330-4EE2-9E9C-2F205C06B4E4}|MasterChefSaleh\\MasterChefSaleh.csproj|solutionrelative:masterchefsaleh\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ADF0DE5F-0330-4EE2-9E9C-2F205C06B4E4}|MasterChefSaleh\\MasterChefSaleh.csproj|c:\\users\\acer\\newrepo\\consoleapp1\\masterchefsaleh\\masterchefsaleh\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{ADF0DE5F-0330-4EE2-9E9C-2F205C06B4E4}|MasterChefSaleh\\MasterChefSaleh.csproj|solutionrelative:masterchefsaleh\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ADF0DE5F-0330-4EE2-9E9C-2F205C06B4E4}|MasterChefSaleh\\MasterChefSaleh.csproj|c:\\users\\acer\\newrepo\\consoleapp1\\masterchefsaleh\\masterchefsaleh\\models\\position.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ADF0DE5F-0330-4EE2-9E9C-2F205C06B4E4}|MasterChefSaleh\\MasterChefSaleh.csproj|solutionrelative:masterchefsaleh\\models\\position.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ADF0DE5F-0330-4EE2-9E9C-2F205C06B4E4}|MasterChefSaleh\\MasterChefSaleh.csproj|c:\\users\\acer\\newrepo\\consoleapp1\\masterchefsaleh\\masterchefsaleh\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ADF0DE5F-0330-4EE2-9E9C-2F205C06B4E4}|MasterChefSaleh\\MasterChefSaleh.csproj|solutionrelative:masterchefsaleh\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ADF0DE5F-0330-4EE2-9E9C-2F205C06B4E4}|MasterChefSaleh\\MasterChefSaleh.csproj|c:\\users\\acer\\newrepo\\consoleapp1\\masterchefsaleh\\masterchefsaleh\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ADF0DE5F-0330-4EE2-9E9C-2F205C06B4E4}|MasterChefSaleh\\MasterChefSaleh.csproj|solutionrelative:masterchefsaleh\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ADF0DE5F-0330-4EE2-9E9C-2F205C06B4E4}|MasterChefSaleh\\MasterChefSaleh.csproj|c:\\users\\acer\\newrepo\\consoleapp1\\masterchefsaleh\\masterchefsaleh\\areas\\admin\\views\\chef\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{ADF0DE5F-0330-4EE2-9E9C-2F205C06B4E4}|MasterChefSaleh\\MasterChefSaleh.csproj|solutionrelative:masterchefsaleh\\areas\\admin\\views\\chef\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ADF0DE5F-0330-4EE2-9E9C-2F205C06B4E4}|MasterChefSaleh\\MasterChefSaleh.csproj|c:\\users\\acer\\newrepo\\consoleapp1\\masterchefsaleh\\masterchefsaleh\\models\\appuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ADF0DE5F-0330-4EE2-9E9C-2F205C06B4E4}|MasterChefSaleh\\MasterChefSaleh.csproj|solutionrelative:masterchefsaleh\\models\\appuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\ACER\\NewRepo\\ConsoleApp1\\MasterChefSaleh\\MasterChefSaleh\\Migrations\\20260120134054_AddedIdentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:MasterChefSaleh\\Migrations\\20260120134054_AddedIdentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ADF0DE5F-0330-4EE2-9E9C-2F205C06B4E4}|MasterChefSaleh\\MasterChefSaleh.csproj|c:\\users\\acer\\newrepo\\consoleapp1\\masterchefsaleh\\masterchefsaleh\\viewmodels\\chefviewmodels\\chefcreatevm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ADF0DE5F-0330-4EE2-9E9C-2F205C06B4E4}|MasterChefSaleh\\MasterChefSaleh.csproj|solutionrelative:masterchefsaleh\\viewmodels\\chefviewmodels\\chefcreatevm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ADF0DE5F-0330-4EE2-9E9C-2F205C06B4E4}|MasterChefSaleh\\MasterChefSaleh.csproj|c:\\users\\acer\\newrepo\\consoleapp1\\masterchefsaleh\\masterchefsaleh\\areas\\admin\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{ADF0DE5F-0330-4EE2-9E9C-2F205C06B4E4}|MasterChefSaleh\\MasterChefSaleh.csproj|solutionrelative:masterchefsaleh\\areas\\admin\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "DashboardController.cs",
+              "DocumentMoniker": "C:\\Users\\ACER\\NewRepo\\ConsoleApp1\\MasterChefSaleh\\MasterChefSaleh\\Areas\\admin\\Controllers\\DashboardController.cs",
+              "RelativeDocumentMoniker": "MasterChefSaleh\\Areas\\admin\\Controllers\\DashboardController.cs",
+              "ToolTip": "C:\\Users\\ACER\\NewRepo\\ConsoleApp1\\MasterChefSaleh\\MasterChefSaleh\\Areas\\admin\\Controllers\\DashboardController.cs",
+              "RelativeToolTip": "MasterChefSaleh\\Areas\\admin\\Controllers\\DashboardController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-20T15:44:12.583Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "appsettings.Development.json",
+              "DocumentMoniker": "C:\\Users\\ACER\\NewRepo\\ConsoleApp1\\MasterChefSaleh\\MasterChefSaleh\\appsettings.Development.json",
+              "RelativeDocumentMoniker": "MasterChefSaleh\\appsettings.Development.json",
+              "ToolTip": "C:\\Users\\ACER\\NewRepo\\ConsoleApp1\\MasterChefSaleh\\MasterChefSaleh\\appsettings.Development.json",
+              "RelativeToolTip": "MasterChefSaleh\\appsettings.Development.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-01-20T15:43:07.191Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\ACER\\NewRepo\\ConsoleApp1\\MasterChefSaleh\\MasterChefSaleh\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "MasterChefSaleh\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\ACER\\NewRepo\\ConsoleApp1\\MasterChefSaleh\\MasterChefSaleh\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "MasterChefSaleh\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAADIAAAAAAAAAAAAEwEcAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-20T15:23:21.642Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Login.cshtml",
+              "DocumentMoniker": "C:\\Users\\ACER\\NewRepo\\ConsoleApp1\\MasterChefSaleh\\MasterChefSaleh\\Views\\Account\\Login.cshtml",
+              "RelativeDocumentMoniker": "MasterChefSaleh\\Views\\Account\\Login.cshtml",
+              "ToolTip": "C:\\Users\\ACER\\NewRepo\\ConsoleApp1\\MasterChefSaleh\\MasterChefSaleh\\Views\\Account\\Login.cshtml",
+              "RelativeToolTip": "MasterChefSaleh\\Views\\Account\\Login.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAwCAAAABcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-20T15:12:35.262Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "AccountController.cs",
+              "DocumentMoniker": "C:\\Users\\ACER\\NewRepo\\ConsoleApp1\\MasterChefSaleh\\MasterChefSaleh\\Controllers\\AccountController.cs",
+              "RelativeDocumentMoniker": "MasterChefSaleh\\Controllers\\AccountController.cs",
+              "ToolTip": "C:\\Users\\ACER\\NewRepo\\ConsoleApp1\\MasterChefSaleh\\MasterChefSaleh\\Controllers\\AccountController.cs",
+              "RelativeToolTip": "MasterChefSaleh\\Controllers\\AccountController.cs",
+              "ViewState": "AgIAACEAAAAAAAAAAAAAACgAAAA6AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-20T13:41:34.1Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "20260120134054_AddedIdentity.cs",
+              "DocumentMoniker": "C:\\Users\\ACER\\NewRepo\\ConsoleApp1\\MasterChefSaleh\\MasterChefSaleh\\Migrations\\20260120134054_AddedIdentity.cs",
+              "RelativeDocumentMoniker": "MasterChefSaleh\\Migrations\\20260120134054_AddedIdentity.cs",
+              "ToolTip": "C:\\Users\\ACER\\NewRepo\\ConsoleApp1\\MasterChefSaleh\\MasterChefSaleh\\Migrations\\20260120134054_AddedIdentity.cs",
+              "RelativeToolTip": "MasterChefSaleh\\Migrations\\20260120134054_AddedIdentity.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-20T13:40:54.751Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "AppUser.cs",
+              "DocumentMoniker": "C:\\Users\\ACER\\NewRepo\\ConsoleApp1\\MasterChefSaleh\\MasterChefSaleh\\Models\\AppUser.cs",
+              "RelativeDocumentMoniker": "MasterChefSaleh\\Models\\AppUser.cs",
+              "ToolTip": "C:\\Users\\ACER\\NewRepo\\ConsoleApp1\\MasterChefSaleh\\MasterChefSaleh\\Models\\AppUser.cs",
+              "RelativeToolTip": "MasterChefSaleh\\Models\\AppUser.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-20T13:19:43.907Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\ACER\\NewRepo\\ConsoleApp1\\MasterChefSaleh\\MasterChefSaleh\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "MasterChefSaleh\\Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\ACER\\NewRepo\\ConsoleApp1\\MasterChefSaleh\\MasterChefSaleh\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "MasterChefSaleh\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-20T13:02:28.875Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\ACER\\NewRepo\\ConsoleApp1\\MasterChefSaleh\\MasterChefSaleh\\Areas\\admin\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "MasterChefSaleh\\Areas\\admin\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\ACER\\NewRepo\\ConsoleApp1\\MasterChefSaleh\\MasterChefSaleh\\Areas\\admin\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "MasterChefSaleh\\Areas\\admin\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAFcBAAAAz+RhbBMmwGIBAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-20T11:54:09.755Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "ChefCreateVM.cs",
+              "DocumentMoniker": "C:\\Users\\ACER\\NewRepo\\ConsoleApp1\\MasterChefSaleh\\MasterChefSaleh\\ViewModels\\ChefViewModels\\ChefCreateVM.cs",
+              "RelativeDocumentMoniker": "MasterChefSaleh\\ViewModels\\ChefViewModels\\ChefCreateVM.cs",
+              "ToolTip": "C:\\Users\\ACER\\NewRepo\\ConsoleApp1\\MasterChefSaleh\\MasterChefSaleh\\ViewModels\\ChefViewModels\\ChefCreateVM.cs",
+              "RelativeToolTip": "MasterChefSaleh\\ViewModels\\ChefViewModels\\ChefCreateVM.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-20T11:21:03.748Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\ACER\\NewRepo\\ConsoleApp1\\MasterChefSaleh\\MasterChefSaleh\\Areas\\admin\\Views\\Chef\\Create.cshtml",
+              "RelativeDocumentMoniker": "MasterChefSaleh\\Areas\\admin\\Views\\Chef\\Create.cshtml",
+              "ToolTip": "C:\\Users\\ACER\\NewRepo\\ConsoleApp1\\MasterChefSaleh\\MasterChefSaleh\\Areas\\admin\\Views\\Chef\\Create.cshtml",
+              "RelativeToolTip": "MasterChefSaleh\\Areas\\admin\\Views\\Chef\\Create.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-20T11:20:49.049Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ChefController.cs",
+              "DocumentMoniker": "C:\\Users\\ACER\\NewRepo\\ConsoleApp1\\MasterChefSaleh\\MasterChefSaleh\\Areas\\admin\\Controllers\\ChefController.cs",
+              "RelativeDocumentMoniker": "MasterChefSaleh\\Areas\\admin\\Controllers\\ChefController.cs",
+              "ToolTip": "C:\\Users\\ACER\\NewRepo\\ConsoleApp1\\MasterChefSaleh\\MasterChefSaleh\\Areas\\admin\\Controllers\\ChefController.cs",
+              "RelativeToolTip": "MasterChefSaleh\\Areas\\admin\\Controllers\\ChefController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-20T11:07:50.68Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Position.cs",
+              "DocumentMoniker": "C:\\Users\\ACER\\NewRepo\\ConsoleApp1\\MasterChefSaleh\\MasterChefSaleh\\Models\\Position.cs",
+              "RelativeDocumentMoniker": "MasterChefSaleh\\Models\\Position.cs",
+              "ToolTip": "C:\\Users\\ACER\\NewRepo\\ConsoleApp1\\MasterChefSaleh\\MasterChefSaleh\\Models\\Position.cs",
+              "RelativeToolTip": "MasterChefSaleh\\Models\\Position.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-20T10:55:06.132Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\ACER\\NewRepo\\ConsoleApp1\\MasterChefSaleh\\MasterChefSaleh\\Contexts\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "MasterChefSaleh\\Contexts\\AppDbContext.cs",
+              "ToolTip": "C:\\Users\\ACER\\NewRepo\\ConsoleApp1\\MasterChefSaleh\\MasterChefSaleh\\Contexts\\AppDbContext.cs",
+              "RelativeToolTip": "MasterChefSaleh\\Contexts\\AppDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAA1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-20T10:44:56.574Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\ACER\\NewRepo\\ConsoleApp1\\MasterChefSaleh\\MasterChefSaleh\\Program.cs",
+              "RelativeDocumentMoniker": "MasterChefSaleh\\Program.cs",
+              "ToolTip": "C:\\Users\\ACER\\NewRepo\\ConsoleApp1\\MasterChefSaleh\\MasterChefSaleh\\Program.cs",
+              "RelativeToolTip": "MasterChefSaleh\\Program.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAAACMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-20T10:30:42.14Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
